@@ -32,3 +32,8 @@
 * Look for other existing solutions
 
 ## Proof Of Concept Apps
+* Demo with the most important question types:
+ * [`asq-text-input-q`](https://github.com/ASQ-USI-Elements/asq-text-input-q) 
+ * [`asq-multi-choice-q`](https://github.com/ASQ-USI-Elements/asq-multi-choice-q) 
+ * [`asq-js-function-body-q`](https://github.com/ASQ-USI-Elements/asq-js-function-body-q) 
+ * [`asq-highlight-q`](https://github.com/ASQ-USI-Elements/asq-highlight-q) 
